@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title">
+  <title>KEY BOSS SPB</title>
+  <rect width="64" height="64" rx="8" fill="#050505"/>
+  <circle cx="23" cy="30" r="10" fill="none" stroke="#D4A037" stroke-width="4"/>
+  <path d="M31 30H52" stroke="#D4A037" stroke-width="4" stroke-linecap="round"/>
+  <path d="M44 30V24" stroke="#D4A037" stroke-width="4" stroke-linecap="round"/>
+  <path d="M50 30V26" stroke="#D4A037" stroke-width="4" stroke-linecap="round"/>
+</svg>
